@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.3"
+  version: "0.10.4"
 
 package:
   name: fps-nbconvert
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-nbconvert/fps_nbconvert-${{ version }}.tar.gz
-    sha256: 863bc363ad43a040f16a883e0841e4c48f52b76b49057a4b08d7a9613382d4e8
+    sha256: cf82f536c92b95c2644446fe25ad81ca66feee5b1dee8c1beb9d1bc3fe5eaae3
 
 build:
   noarch: python
@@ -26,7 +26,7 @@ requirements:
     - python >=${{ python_min }}
     - fastapi-core
     - fps
-    - jupyverse-api >=0.15.0,<0.16.0
+    - jupyverse-api >=0.15.0,<0.17.0
     - jupyverse-auth >=0.2.0,<0.3.0
     - jupyverse-nbconvert >=0.1.0,<0.2.0
     - nbconvert
